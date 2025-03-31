@@ -1,0 +1,89 @@
+int a;
+   cout<<"Enter a number"<<endl;
+   cin>>a;
+   int b=2;
+   bool isprime=1;
+   
+   while(b<a){
+       if(a%b==0){
+           cout<<"not prime";
+           isprime=0;
+           break;
+       }
+       b++;
+   }
+   if(isprime){
+        cout<<"prime";
+   }
+
+
+
+
+
+int i;
+   cout<<"Enter the number of rows"<<endl;
+   cin>>i;
+   int j;
+   cout<<"Enter number of columns"<<endl;
+   cin>>j;
+   int n,m;
+   n=1;
+   while(n<=i){
+       m=1;
+       while(m<=j){
+           cout<<n;
+           m++;
+       }
+       cout<<endl;
+       n++;
+       
+
+
+
+
+
+ int i;
+   cout<<"Enter the number of rows"<<endl;
+   cin>>i;
+   int j;
+   cout<<"Enter number of columns"<<endl;
+   cin>>j;
+   int n,m;
+   n=1;
+   while(n<=i){
+       m=n;
+       while(m<=j){
+           cout<<"*";
+           m++;
+       }
+       cout<<endl;
+       n++;
+       
+   }
+
+
+
+
+
+ int n;
+   cout<<"Enter the number of rows"<<endl;
+   cin>>n;
+  
+   int i,j;
+   i=1;j=1;
+   while(i<=n){
+      
+       while(j<=i){
+           
+           cout<<j;
+           j++;
+       }
+        j=1;
+         i++;
+       cout<<endl;
+       
+     
+       
+   }
+   
+   

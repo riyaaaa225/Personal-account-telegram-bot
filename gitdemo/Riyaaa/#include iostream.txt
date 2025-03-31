@@ -1,0 +1,42 @@
+#include <iostream>
+using namespace std;
+int main() {
+    // Write C++ code here
+ int a;
+ cout<<"Enter a number to check whether it is prime or not."<<endl;
+ cin>>a;
+ int b=2;
+ bool isprime=1;
+ while(b<a){
+     if(a%b==0){
+         cout<<"not prime.";
+         isprime=0;
+         break;
+     }
+     b++;
+ }
+ if(isprime){
+     cout<<"Prime";
+ }
+    return 0;
+}
+
+
+
+
+
+#include <iostream>
+using namespace std;
+int main() {
+    // Write C++ code here
+ int a;
+ cout<<"Enter a number to check whether it is even or odd."<<endl;
+ cin>>a;
+ if(a%2==0){
+     cout<<"even";
+ }
+ else{
+     cout<<"odd";
+ }
+    return 0;
+}

@@ -1,0 +1,204 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+}
+
+#main {
+    height: 100%;
+    width: 100%;
+    background-color: rgb(181, 140, 87);
+    display: flex;
+}
+
+#part1 {
+    height: 100%;
+    width: 26%;
+    /*background-color: red;*/
+}
+
+#part2 {
+    height: 100%;
+    width: 67%;
+    background-color: blue;
+    background-image: url(https://images.unsplash.com/photo-1654944989990-9da8fa364ca1?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    background-position: center;
+    transform: translateX(-100%); /* Start from the left, hidden */
+    animation: imageSlideIn 1.5s ease-out forwards;
+    animation-delay: 0.5s; 
+}
+#overlay{
+    height: 100%;
+    width: 100%;
+    background-color:  rgba(75, 64, 50, 0.515);
+}
+
+#part3 {
+    height: 100%;
+    width: 7%;
+    /*background-color: green;*/
+}
+#text-div{
+    /*height: 300px;*/
+    position: absolute;
+    width: 400px;
+    /*background-color: red;*/
+    left: 7%;
+    top: 50%;
+    transform: translate(0, -50%);
+}
+
+
+#text-div>h1{
+    font-size: 95px;
+    font-family: monument;
+    font-weight: 800;
+    letter-spacing: 8px;
+    line-height: 78px;
+    color: #fff;
+    text-transform: uppercase;
+    opacity: 0; /* Initial state for animation */
+    animation: fadeSlideUp 1s ease forwards;   
+}
+
+#text-div h1:nth-child(1) {
+    animation-delay: 1s;
+}
+
+#text-div h1:nth-child(2) {
+    animation-delay: 1.5s;
+}
+
+#text-div h1:nth-child(3) {
+    animation-delay: 2s;
+}
+
+#text-div h1:nth-child(4) {
+    animation-delay: 2.5s;
+}
+
+
+
+#small-img-div{
+    height: 400px;
+    width: 300px;
+    /*background-color: red;*/
+    background-image: url(https://images.unsplash.com/photo-1707119269306-f4ee0564ba29?q=80&w=1964&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    top: 50%;
+    right: 5%;
+    transform: translate(0, -50%);
+}
+#vertical-text {
+    position: absolute;
+    right: -5%;
+    top: 10%;
+    overflow: hidden; /* Hides text initially for the masked effect */
+    transform: rotate(90deg); /* Rotates container */
+    transform-origin: left top;
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Spacing between words */
+}
+
+#vertical-text span {
+    display: inline-block;
+    font-size: 70px;
+    font-weight: 900;
+    color: #fff;
+    text-transform: uppercase;
+    font-family: monument;
+    opacity: 0; /* Hidden initially */
+    transform: translateY(100%); /* Start below the view */
+    animation: slideReveal 1s ease-out forwards;
+}
+
+#vertical-text span:nth-child(1) {
+    animation-delay: 2.5s; /* Delay for "Selection" */
+}
+
+#vertical-text span:nth-child(2) {
+    animation-delay: 2.8s; /* Delay for "Winter" */
+}
+
+/* Keyframe for slide and reveal effect */
+@keyframes slideReveal {
+    0% {
+        opacity: 0;
+        transform: translateY(100%); /* Start below */
+    }
+    50% {
+        opacity: 1;
+        transform: translateY(0); /* Slide into view */
+    }
+    100% {
+        transform: translateY(-20%); /* Move slightly up for dynamic effect */
+    }
+}
+
+/*#vertical-text h1{
+    font-size: 70px;
+    font-weight: 900;
+    color: #fff;
+    
+    letter-spacing: 15px;
+    
+    
+    font-family: monument;
+    -webkit-text-stroke-width: 2px;
+    -webkit-text-stroke-color: #fff;
+    white-space: nowrap; /* Prevents wrapping */
+    /*transform: translateX(100%) rotate(90deg); /* Starting position offscreen */
+    /*animation: slideInMask 1s ease-out forwards; /* Apply the animation */
+    /*animation-delay: 2.5s; 
+}*/
+
+
+
+#nav{
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 350px;
+    left: 6%;
+    top: 5%;
+    /*background-color: red;*/
+}
+#nav img{
+    height: 60px;
+    
+}
+#nav h5{
+    font-size: 20px;
+    color: #fff;
+    font-family: gilroy;
+}
+@keyframes fadeSlideUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@keyframes imageSlideIn {
+    0% {
+        transform: translateX(-100%); /* Start off-screen to the left */
+    }
+    100% {
+        transform: translateX(0); /* End at the final position */
+    }
+}

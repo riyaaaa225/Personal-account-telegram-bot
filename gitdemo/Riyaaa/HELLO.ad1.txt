@@ -1,0 +1,34 @@
+﻿Created By AccessData® FTK® Imager 3.1.2.0 
+
+Case Information: 
+Acquired using: ADI3.1.2.0
+Case Number: abc
+Evidence Number: 1
+Unique Description: none
+Examiner: A
+Notes: ABCD
+
+--------------------------------------------------------------
+
+Information for C:\Users\ASUS\Desktop\Riyaaa\HELLO.ad1:
+[Files Unable to be Added]
+ HELLO.ad1
+[Computed Hashes]
+ MD5 checksum:    63d5ed9386f54d0447d56a4fc910f233
+ SHA1 checksum:   ab4bc470dd4cced77efa253f8a6a482ad467dfc9
+
+Image information:
+ Acquisition started:   Thu Aug 03 11:01:44 2023
+ Acquisition finished:  Thu Aug 03 11:01:45 2023
+ Segment list:
+  C:\Users\ASUS\Desktop\Riyaaa\HELLO.ad1
+
+
+---------- Errors during AD1 creation ----------
+AD Exception: The process cannot access the file because it is being used by another process. (32). Filename = "C:\Users\ASUS\Desktop\Riyaaa\HELLO.ad1"
+
+Image Verification Results:
+ Verification started:  Thu Aug 03 11:01:45 2023
+ Verification finished: Thu Aug 03 11:01:45 2023
+ MD5 checksum:    63d5ed9386f54d0447d56a4fc910f233 : verified
+ SHA1 checksum:   ab4bc470dd4cced77efa253f8a6a482ad467dfc9 : verified

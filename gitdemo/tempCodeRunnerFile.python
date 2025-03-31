@@ -1,0 +1,16 @@
+# Enter your code here. Read input from STDIN. Print output to STDOUT
+n = int(input())
+b = int(input())
+a = []
+m = []
+for i in range(0, n):
+    ele = input()
+    a.append(ele)
+for j in range(0, b):
+    lml = input()
+    m.append(lml)
+a1 = set(a)
+b1 = set(b)
+new = a1.union(b1)
+new1 = list(new)
+print(len(new))
